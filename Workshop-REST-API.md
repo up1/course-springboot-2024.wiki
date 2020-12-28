@@ -4,7 +4,7 @@
 * Get all users => GET /users
 * Get user by id => GET /users/{id}
 
-UserController.java
+**UserController.java**
 ```
 @RestController
 public class UserController {
@@ -26,7 +26,7 @@ public class UserController {
 }
 ```
 
-UserResponse.java
+**UserResponse.java**
 ```
 public class UserResponse {
     private int id;
