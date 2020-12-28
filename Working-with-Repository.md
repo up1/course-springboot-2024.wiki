@@ -2,7 +2,7 @@
 
 ## Using [Spring Data JPA](https://spring.io/projects/spring-data-jpa)
 
-Create User Entity => User.java
+**Create User Entity => User.java**
 ```
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
@@ -27,7 +27,7 @@ public class User {
     // Setter/Getter methods
 ```
 
-Create Repository with JpaRepository => UserRepository.java
+**Create Repository with JpaRepository => UserRepository.java**
 ```
 import org.springframework.data.jpa.repository.JpaRepository;
 
