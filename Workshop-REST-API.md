@@ -5,6 +5,6 @@
 * How to test Repository ?
 * [REST Controller with Repository](https://github.com/up1/course-springboot-2020/wiki/Controller-use-Repository)
 * Working with Service layer
-* How to test Service ?
+* How to test Service layer ?
 
 
