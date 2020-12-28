@@ -1,6 +1,6 @@
 # How to test REST Controller with Repository ?
 
-## Controller use Repository !!
+## 1. Controller use Repository !!
 
 **UserController.java**
 ```
@@ -39,3 +39,27 @@ public UserResponse getUserById(@PathVariable int id) {
 }
 ```
 
+## 2. Error handler with REST API
+* Using controller advice
+
+UserNotFoundAdvice.java
+```
+@ControllerAdvice
+public class UserNotFoundAdvice {
+    @ResponseBody
+    @ExceptionHandler(UserNotFoundException.class)
+    @ResponseStatus(HttpStatus.NOT_FOUND)
+    String userNotFoundHandler(UserNotFoundException e) {
+        return e.getMessage();
+    }
+}
+```
+
+UserNotFoundException.java
+```
+public class UserNotFoundException extends RuntimeException {
+    public UserNotFoundException(int id) {
+        super("Could not find user " + id);
+    }
+}
+```
