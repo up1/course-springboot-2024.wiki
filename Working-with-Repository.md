@@ -1,0 +1,37 @@
+# Working with Repository + H2 database
+
+## Using [Spring Data JPA](https://spring.io/projects/spring-data-jpa)
+
+Create User Entity => User.java
+```
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.Id;
+
+@Entity
+public class User {
+    @Id
+    @GeneratedValue
+    private int id;
+    private String name;
+    private int age;
+
+    public User() {
+    }
+
+    public User(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    // Setter/Getter methods
+```
+
+Create Repository with JpaRepository => UserRepository.java
+```
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface UserRepository extends JpaRepository<User, Integer> {
+
+}
+```
