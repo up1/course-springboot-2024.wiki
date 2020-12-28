@@ -90,5 +90,14 @@ public UserResponse updateUser(@RequestBody UserRequest newUser, @PathVariable i
     return updatedUserResponse;
 }
 ```
+## 4. Working with HTTP DELETE => delete user by id
 
+DELETE /users/{id}
+
+```
+@DeleteMapping("/users/{id}")
+public void deleteUser(@PathVariable int id) {
+    // TODO
+}
+```
 
