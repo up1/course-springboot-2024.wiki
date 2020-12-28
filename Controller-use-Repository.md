@@ -1,0 +1,41 @@
+# How to test REST Controller with Repository ?
+
+## Controller use Repository !!
+
+**UserController.java**
+```
+@RestController
+public class UserController {
+
+    private final UserRepository userRepository;
+
+    public UserController(UserRepository userRepository) {
+        this.userRepository = userRepository;
+    }
+```
+
+### Get all users
+```
+@GetMapping("/users")
+public List<UserResponse> getAllUsers() {
+    List<UserResponse> userResponseList = new ArrayList<>();
+    List<User> users = userRepository.findAll();
+    for (User user : users) {
+        userResponseList.add(new UserResponse(user.getId(),
+                user.getName(), user.getAge()));
+    }
+    return userResponseList;
+}
+```
+
+### Get user by id
+```
+@GetMapping("/users/{id}")
+public UserResponse getUserById(@PathVariable int id) {
+    User user = userRepository.findById(id).orElseThrow(() -> new UserPrincipalNotFoundException(id))
+    UserResponse userResponse = new UserResponse(user.getId(),
+            user.getName(), user.getAge());
+    return userResponse;
+}
+```
+
