@@ -4,6 +4,12 @@
   * @SpringBootTest
   * @WebMvcTest
 
+
+Run test in command line
+```
+$mvnw clean test
+```
+
 ## Testing with @SpringBootTest
 
 **UserControllerSpringBootTest.java**
