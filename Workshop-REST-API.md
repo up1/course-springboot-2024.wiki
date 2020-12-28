@@ -45,4 +45,50 @@ public class UserResponse {
 }
 ```
 
+## 2. Working with HTTP POST => create new user
+
+POST /users
+```
+{
+    "name": "test",
+    "age": 45
+}
+```
+
+```
+@PostMapping("/users")
+public UserResponse createNewUser(@RequestBody UserRequest newUser) {
+    UserResponse newUserResponse = new UserResponse(
+            1,
+            newUser.getName(),
+            newUser.getAge());
+    return newUserResponse;
+}
+```
+
+## 3. Working with HTTP PUT => updateuser
+
+PUT /users/{id}
+```
+{
+    "name": "test",
+    "age": 45
+}
+```
+
+```
+@PutMapping("/users/{id}")
+public UserResponse updateUser(@RequestBody UserRequest newUser, @PathVariable int id) {
+    // TODO
+    // 1. find by id
+    // 2. found => update user
+    // 3. not found => ?? (create ? or throw error)
+    UserResponse updatedUserResponse = new UserResponse(
+            id,
+            newUser.getName(),
+            newUser.getAge());
+    return updatedUserResponse;
+}
+```
+
 
