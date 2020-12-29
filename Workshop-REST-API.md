@@ -1,4 +1,5 @@
 # Workshop REST API
+* [Slide](https://github.com/up1/course-springboot-2020/blob/main/slide/SCK-SPRING-BOOT-RESTFUL-API-WORKSHOP.pdf)
 * Controller layer
   * [Create REST Controller](https://github.com/up1/course-springboot-2020/wiki/Create-REST-API)
   * [How to test REST Controller ?](https://github.com/up1/course-springboot-2020/wiki/Controller-Testing)
