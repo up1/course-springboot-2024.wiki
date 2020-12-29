@@ -101,3 +101,27 @@ public void deleteUser(@PathVariable int id) {
 }
 ```
 
+## 5. Manage error
+
+**UserNotFoundAdvice.java**
+```
+@ControllerAdvice
+public class UserNotFoundAdvice {
+    @ResponseBody
+    @ExceptionHandler(UserNotFoundException.class)
+    @ResponseStatus(HttpStatus.NOT_FOUND)
+    String userNotFoundHandler(UserNotFoundException e) {
+        return e.getMessage();
+    }
+}
+```
+
+**UserNotFoundException.java**
+```
+public class UserNotFoundException extends RuntimeException {
+    public UserNotFoundException(int id) {
+        super("Could not find user " + id);
+    }
+}
+```
+
