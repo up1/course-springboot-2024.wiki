@@ -1,0 +1,14 @@
+# API Document with [Swagger](https://swagger.io/) or [SpringDoc](https://springdoc.org/)
+
+
+Edit file `pom.xml`
+```
+<dependency>
+    <groupId>org.springdoc</groupId>
+    <artifactId>springdoc-openapi-ui</artifactId>
+    <version>1.5.2</version>
+</dependency>
+```
+
+URL of Swagger UI
+* http://localhost:8080/swagger-ui.html
