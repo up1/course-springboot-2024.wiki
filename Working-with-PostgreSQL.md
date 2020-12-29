@@ -1,0 +1,43 @@
+# Working with PostgreSQL
+* PostgreSQL for production
+* H2 for testing
+
+## 1. Edit file `pom.xml`
+```
+<!-- For production-->
+<dependency>
+    <groupId>org.postgresql</groupId>
+    <artifactId>postgresql</artifactId>
+    <scope>runtime</scope>
+</dependency>
+<!-- For Testing-->
+<dependency>
+    <groupId>com.h2database</groupId>
+    <artifactId>h2</artifactId>
+    <scope>test</scope>
+</dependency>
+```
+
+## 2. Configuration database in application
+
+**For production :: PostgreSQL**
+
+* File `src/main/resources/application.properties`
+```
+spring.datasource.url=${POSTGRES_URL:jdbc:postgresql://localhost:5432/demo}
+spring.datasource.username=${POSTGRES_USER:postgres}
+spring.datasource.password=${POSTGRES_PASS:}
+
+spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.PostgreSQLDialect
+
+# Hibernate ddl auto (create, create-drop, validate, update)
+spring.jpa.hibernate.ddl-auto = update
+```
+
+**For testing :: H2 database**
+
+* File `src/test/resources/application.properties`
+```
+# Hibernate ddl auto (create, create-drop, validate, update)
+spring.jpa.hibernate.ddl-auto = update
+```
