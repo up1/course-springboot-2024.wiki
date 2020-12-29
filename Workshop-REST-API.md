@@ -3,7 +3,7 @@
 * Controller layer
   * [Create REST Controller](https://github.com/up1/course-springboot-2020/wiki/Create-REST-API)
   * [How to test REST Controller ?](https://github.com/up1/course-springboot-2020/wiki/Controller-Testing)
-  * API Document with Swagger UI
+  * [API Document with Swagger UI](https://github.com/up1/course-springboot-2020/wiki/API-Document-with-Swagger)
 * Service layer
   * [Working with Service layer](https://github.com/up1/course-springboot-2020/wiki/Working-with-Service)
   * How to test Service layer ?
