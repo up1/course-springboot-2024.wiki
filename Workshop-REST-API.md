@@ -4,7 +4,7 @@
   * [Create REST Controller](https://github.com/up1/course-springboot-2020/wiki/Create-REST-API)
   * [How to test REST Controller ?](https://github.com/up1/course-springboot-2020/wiki/Controller-Testing)
 * Service layer
-  * Working with Service layer
+  * [Working with Service layer](https://github.com/up1/course-springboot-2020/wiki/Working-with-Service)
   * How to test Service layer ?
   * Controller + Service
 * Repository layer
