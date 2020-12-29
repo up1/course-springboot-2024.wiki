@@ -10,7 +10,7 @@
   * Controller + Service
 * Repository layer
   * [Working with Repository + Spring Data JPA](https://github.com/up1/course-springboot-2020/wiki/Working-with-Repository)
-  * How to test Repository ?
+  * [How to test Repository ?](https://github.com/up1/course-springboot-2020/wiki/Repository-Testing)
   * [REST Controller + Repository](https://github.com/up1/course-springboot-2020/wiki/Controller-use-Repository)
   * Service + Repository
   * [Working with PostgreSQL](https://github.com/up1/course-springboot-2020/wiki/Working-with-PostgreSQL)
