@@ -16,11 +16,21 @@ public class UserController {
         userResponseList.add(new UserResponse(2,"demo 2", 35));
         return userResponseList;
     }
-
+    
+    // Demo of Path Variable
     @GetMapping("/users/{id}")
     public UserResponse getUserById(@PathVariable int id) {
         UserResponse userResponse = new UserResponse(id, "Demo", 40);
         return userResponse;
+    }
+
+    // Demo of Request Parameter ?page=1
+    @GetMapping("/user")
+    public List<UserResponse> getAllUser(@RequestParam(defaultValue = "1") int page) {
+        List<UserResponse> userResponseList = new ArrayList<>();
+        userResponseList.add(new UserResponse(1, "demo 1", 30));
+        userResponseList.add(new UserResponse(2, "demo 2", 35));
+        return userResponseList;
     }
 
 }
