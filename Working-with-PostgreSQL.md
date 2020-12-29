@@ -59,3 +59,15 @@ Run testing and see result
 ```
 $mvnw clean test
 ```
+
+## Tuning Datasource configuration (application.properties)
+```
+spring.jpa.open-in-view=false
+
+spring.datasource.hikari.minimumIdle=3
+spring.datasource.hikari.maximumPoolSize=10
+spring.datasource.hikari.poolName=SpringBootJPAHikariCP
+spring.datasource.hikari.connectionTimeout=10000
+spring.datasource.hikari.idleTimeout=100
+spring.datasource.hikari.maxLifetime=120000
+```
