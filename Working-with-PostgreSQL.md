@@ -60,7 +60,7 @@ Run testing and see result
 $mvnw clean test
 ```
 
-## Tuning Datasource configuration (application.properties)
+## Tuning Datasource [configuration](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#common-application-properties-data) (application.properties)
 ```
 spring.jpa.open-in-view=false
 
