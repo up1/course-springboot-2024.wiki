@@ -1,5 +1,5 @@
 # Working with Gateway
-* Call API from `https://jsonplaceholder.cypress.io`
+* Call API from `https://jsonplaceholder.cypress.io/posts/{id}`
 
 ## 1. Edit file `application.properties`
 ```
@@ -52,4 +52,12 @@ public class PostResponse {
     private String body;
 
     // Setter/Getter methods
+```
+
+## 4. Create bean of RestTemplate
+```
+@Bean
+public RestTemplate restTemplate() {
+    return new RestTemplateBuilder().build();
+}
 ```
