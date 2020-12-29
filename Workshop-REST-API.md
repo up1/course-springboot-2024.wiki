@@ -16,6 +16,6 @@
   * [Working with PostgreSQL](https://github.com/up1/course-springboot-2020/wiki/Working-with-PostgreSQL)
 * Gateway layer
   * [Working with Gateway](https://github.com/up1/course-springboot-2020/wiki/Gateway-example)
-  * Gateway testing
+  * [Gateway Testing](https://github.com/up1/course-springboot-2020/wiki/Gateway-Testing)
 
 
