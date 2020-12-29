@@ -6,7 +6,7 @@
   * [API Document with Swagger UI](https://github.com/up1/course-springboot-2020/wiki/API-Document-with-Swagger)
 * Service layer
   * [Working with Service layer](https://github.com/up1/course-springboot-2020/wiki/Working-with-Service)
-  * How to test Service layer ?
+  * [How to test Service layer ?](https://github.com/up1/course-springboot-2020/wiki/Service-Testing)
   * Controller + Service
 * Repository layer
   * [Working with Repository + Spring Data JPA](https://github.com/up1/course-springboot-2020/wiki/Working-with-Repository)
