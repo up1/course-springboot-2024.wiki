@@ -34,6 +34,11 @@ spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.PostgreSQLDialec
 spring.jpa.hibernate.ddl-auto = update
 ```
 
+Start server for testing configuration
+```
+$mvnw spring-boot:run
+```
+
 **For testing :: H2 database**
 
 * File `src/test/resources/application.properties`
@@ -48,4 +53,9 @@ spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.H2Dialect
 
 # Hibernate ddl auto (create, create-drop, validate, update)
 spring.jpa.hibernate.ddl-auto=update
+```
+
+Run testing and see result
+```
+$mvnw clean test
 ```
