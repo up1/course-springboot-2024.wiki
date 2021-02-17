@@ -75,6 +75,17 @@ public UserResponse createNewUser(@RequestBody UserRequest newUser) {
     return newUserResponse;
 }
 ```
+Validation rules
+```
+name
++ not null , empty
++ ห้ามมีตัวเลข
++ ความยาวไม่เกิน 50
+age
++ number only
++ 18-99
+```
+
 
 ## 3. Working with HTTP PUT => updateuser
 
