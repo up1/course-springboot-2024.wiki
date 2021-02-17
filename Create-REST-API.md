@@ -86,6 +86,11 @@ age
 + 18-99
 ```
 
+Business process/flow (name, age)
+1. Check name (duplicate ?)
+   + NameDuplicateException
+2. Create new user in database
+3. Return new user + id
 
 ## 3. Working with HTTP PUT => updateuser
 
