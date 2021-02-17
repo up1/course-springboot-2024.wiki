@@ -1,5 +1,5 @@
 # Working with Gateway
-* Call API from `https://jsonplaceholder.cypress.io/posts/{id}`
+* Call API from `https://jsonplaceholder.typicode.com//posts/{id}`
 
 ## Add dependency in `pom.xml`
 * Contract Stub Runner
@@ -41,7 +41,7 @@
 
 ## 1. Edit file `application.properties`
 ```
-post.api.url=https://jsonplaceholder.cypress.io
+post.api.url=https://jsonplaceholder.typicode.com
 ```
 
 ## 2. Create file PostGateway.java
