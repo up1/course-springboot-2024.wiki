@@ -64,7 +64,6 @@ $mvnw clean test
 
 ## Tuning Datasource [configuration](https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#common-application-properties-data) (application.properties)
 ```
-spring.jpa.open-in-view=false
 
 spring.datasource.hikari.minimumIdle=3
 spring.datasource.hikari.maximumPoolSize=10
