@@ -1,5 +1,5 @@
 # Working with Gateway
-* Call API from `https://jsonplaceholder.typicode.com//posts/{id}`
+* Call API from `https://jsonplaceholder.typicode.com/posts/{id}`
 
 ## Add dependency in `pom.xml`
 * Contract Stub Runner
