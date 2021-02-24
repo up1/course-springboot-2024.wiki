@@ -26,7 +26,7 @@
 ```
 spring.datasource.url=${POSTGRES_URL:jdbc:postgresql://localhost:5432/demo}
 spring.datasource.username=${POSTGRES_USER:postgres}
-spring.datasource.password=${POSTGRES_PASS:}
+spring.datasource.password=${POSTGRES_PASS:password}
 
 spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.PostgreSQLDialect
 
