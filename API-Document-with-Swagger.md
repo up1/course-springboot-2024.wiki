@@ -6,7 +6,7 @@ Edit file `pom.xml`
 <dependency>
     <groupId>org.springdoc</groupId>
     <artifactId>springdoc-openapi-ui</artifactId>
-    <version>1.5.2</version>
+    <version>1.5.10</version>
 </dependency>
 ```
 
