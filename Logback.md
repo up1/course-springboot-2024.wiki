@@ -1,4 +1,4 @@
-## Working with Logback
+## Working with [Logback](https://logback.qos.ch/)
 
 Add file `src/main/resources/logback-spring.xml`
 ```
