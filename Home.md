@@ -1,4 +1,7 @@
 # List of workshops and code examples
+* [REST API workshop](https://github.com/up1/course-springboot-2022/wiki/Workshop-REST-API)
+
+
 
 
 ### Code coverage with Jacoco + Gradle
