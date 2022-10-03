@@ -18,4 +18,8 @@
   * [Working with Gateway](https://github.com/up1/course-springboot-2020/wiki/Gateway-example)
   * [Gateway Testing](https://github.com/up1/course-springboot-2020/wiki/Gateway-Testing)
 
+* Logging with Logback
+  * [Logback and JSON format](Logback)
+  
+
 
