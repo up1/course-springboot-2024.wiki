@@ -15,8 +15,10 @@
   * Service + Repository
   * [Working with PostgreSQL](https://github.com/up1/course-springboot-2020/wiki/Working-with-PostgreSQL)
 * Gateway layer
-  * [Working with Gateway](https://github.com/up1/course-springboot-2020/wiki/Gateway-example)
-  * [Gateway Testing](https://github.com/up1/course-springboot-2020/wiki/Gateway-Testing)
+  * Working with RestTemplate
+    * [Working with Gateway](https://github.com/up1/course-springboot-2020/wiki/Gateway-example)
+    * [Gateway Testing](https://github.com/up1/course-springboot-2020/wiki/Gateway-Testing)
+  * [Working with OpenFeign](https://github.com/up1/course-springboot-2022/wiki/Working-with-OpenFeign)
 
 * Logging with Logback
   * [Logback and JSON format](Logback)
