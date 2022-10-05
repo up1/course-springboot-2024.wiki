@@ -29,7 +29,11 @@
 * Prometheus
 
 ```
+info.app.name=My demo service
+info.app.description=My demo service description
+info.app.version=1.0.0
 management.endpoints.web.exposure.include=health,info,prometheus
+
 ```
 
 ### 3. Start the spring boot server
