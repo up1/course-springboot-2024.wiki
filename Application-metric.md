@@ -66,3 +66,43 @@ management.endpoints.web.exposure.include=health,info,prometheus
 }
 ```
 
+### 4. Custom metric in your app with Micrometer
+
+DemoMetricController.java
+```
+@RestController
+public class DemoMetricController {
+
+    @Autowired
+    private MeterRegistry meterRegistry;
+
+    @GetMapping("/count/{message}")
+    public ResponseEntity<String> count(String message) {
+        if("success".equals(message)) {
+            generateMetric("success");
+            return new ResponseEntity<>("Success", HttpStatus.OK);
+        } else if("notfound".equals(message)) {
+            generateMetric("notfound");
+            return new ResponseEntity<>("Not found", HttpStatus.NOT_FOUND);
+        }
+        generateMetric("error");
+        return new ResponseEntity<>("Error", HttpStatus.INTERNAL_SERVER_ERROR);
+    }
+
+    private void generateMetric(String success) {
+        Counter counter = Counter
+                .builder("hello-springboot")
+                .description("Success case")
+                .tag("result", success)
+                .register(meterRegistry);
+        counter.increment();
+    }
+
+}
+```
+
+Try to call API
+* http://localhost:8080/count/success
+* http://localhost:8080/count/notfound
+* http://localhost:8080/count/error
+
