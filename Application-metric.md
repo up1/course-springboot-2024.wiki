@@ -22,3 +22,16 @@
 	<scope>runtime</scope>
 </dependency>
 ```
+
+### 2. Expose prometheus via Management endpoint for web in file `application.properties`
+* Healthcheck
+* Info
+* Prometheus
+
+```
+management.endpoints.web.exposure.include=health,info,prometheus
+```
+
+### 3. Start the spring boot server
+* Check result in URL = `http://localhost:8080/actuator`
+
