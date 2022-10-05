@@ -25,18 +25,18 @@
   * Programatic
 
 * Observability of service with Spring Boot
-  * [Application metric](https://github.com/up1/course-springboot-2022/wiki/Application-metric)
+  * [Application metric](Application-metric)
     * [Actuator](https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/production-ready.html)
     * [Micrometer](https://micrometer.io/)
     * [Prometheus](https://prometheus.io/)
     * [Grafana](https://grafana.com/)
-  * [Distributed tracing](Distributed tracing)
+  * [Distributed tracing](Distributed-tracing)
     * [Spring Cloud Sleuth](https://spring.io/projects/spring-cloud-sleuth)
     * [OpenTelemetry](https://opentelemetry.io/)
     * Tools
       * [Zipkin](https://zipkin.io/)
       * [Jaeger](https://www.jaegertracing.io/)
-  * [Log aggregation](Log aggregation)
+  * [Log aggregation](Log-aggregation)
     * Logging with [Logback + JSON](Logback)
     * [ELK Stack](https://www.elastic.co/)
       * Elasticsearch
