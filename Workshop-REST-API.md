@@ -25,7 +25,7 @@
   * Programatic
 
 * Observability of service with Spring Boot
-  * [Application metric](Application metric)
+  * [Application metric](https://github.com/up1/course-springboot-2022/wiki/Application-metric)
     * [Actuator](https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/production-ready.html)
     * [Micrometer](https://micrometer.io/)
     * [Prometheus](https://prometheus.io/)
