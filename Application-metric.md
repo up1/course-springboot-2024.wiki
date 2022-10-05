@@ -37,7 +37,7 @@ management.endpoints.web.exposure.include=health,info,prometheus
 ```
 
 ### 3. Start the spring boot server
-* Check result in URL = `http://localhost:8080/actuator`
+* Check result in URL = http://localhost:8080/actuator
 
 ```
 {
