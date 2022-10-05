@@ -39,3 +39,30 @@ management.endpoints.web.exposure.include=health,info,prometheus
 ### 3. Start the spring boot server
 * Check result in URL = `http://localhost:8080/actuator`
 
+```
+{
+  "_links": {
+    "self": {
+      "href": "http://localhost:8080/actuator",
+      "templated": false
+    },
+    "health-path": {
+      "href": "http://localhost:8080/actuator/health/{*path}",
+      "templated": true
+    },
+    "health": {
+      "href": "http://localhost:8080/actuator/health",
+      "templated": false
+    },
+    "info": {
+      "href": "http://localhost:8080/actuator/info",
+      "templated": false
+    },
+    "prometheus": {
+      "href": "http://localhost:8080/actuator/prometheus",
+      "templated": false
+    }
+  }
+}
+```
+
