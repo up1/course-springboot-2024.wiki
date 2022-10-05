@@ -32,7 +32,7 @@ File `logback-spring.xml`
         </encoder>
     </appender>
 
-    <logger name="com.demo.mylog" additivity="false" level="info">
+    <logger name="com.demo.demo-log" additivity="false" level="info">
         <appender-ref ref="SAVE-TO-FILE" />
         <appender-ref ref="STDOUT" />
     </logger>
