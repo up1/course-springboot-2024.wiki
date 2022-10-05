@@ -5,7 +5,7 @@
   * Logstash + Beat
   * Kibana
 
-## Working with Logback library ***
+## Working with Logback library
 
 File `logback-spring.xml`
 ```
@@ -46,4 +46,22 @@ File `logback-spring.xml`
         <appender-ref ref="STDOUT" />
     </root>
 </configuration>
+```
+
+**Create logger in Java class**
+
+From class name
+```
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+private static final Logger log = LoggerFactory.getLogger(MyClass.class);
+```
+
+From logger name
+```
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+private static final Logger log = LoggerFactory.getLogger("outbound-logs");
 ```
