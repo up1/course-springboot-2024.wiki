@@ -31,11 +31,11 @@
     * Prometheus
     * Grafana
   * [Distributed tracing](Distributed-tracing)
-    * [Spring Cloud Sleuth](https://spring.io/projects/spring-cloud-sleuth)
-    * [OpenTelemetry](https://opentelemetry.io/)
+    * Spring Cloud Sleuth
+    * OpenTelemetry
     * Tools
-      * [Zipkin](https://zipkin.io/)
-      * [Jaeger](https://www.jaegertracing.io/)
+      * Zipkin
+      * Jaeger
   * [Log aggregation](Log-aggregation)
     * Logging with [Logback + JSON](Logback)
     * [ELK Stack](https://www.elastic.co/)
