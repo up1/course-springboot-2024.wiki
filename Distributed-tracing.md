@@ -9,7 +9,6 @@
 ### 1. Add dependency in file `pom.xml`
 * Spring Cloud Sleuth
 * Zipkin client
-* Jaeger client
 ```
 <dependency>
 	<groupId>org.springframework.cloud</groupId>
@@ -19,9 +18,33 @@
 	<groupId>org.springframework.cloud</groupId>
 	<artifactId>spring-cloud-starter-sleuth</artifactId>
 </dependency>
-<dependency>
-	<groupId>io.jaegertracing</groupId>
-	<artifactId>jaeger-client</artifactId>
-	<version>1.8.1</version>
-</dependency>
 ```
+
+### 2. Start Zipkin and Jaeger
+
+Zipkin
+```
+$curl -sSL https://zipkin.io/quickstart.sh | bash -s
+$java -jar zipkin.jar
+```
+Access to Zipkin server with URL=http://localhost:9411
+
+### 3. Config Zipkin server  in file `application.properties`
+
+```
+spring.application.name=service-1
+
+# Zipkin
+spring.zipkin.baseUrl=http://localhost:9411
+```
+
+### 4. Start Spring boot service
+* service1 (port=8081) -> service2 (port=8082)
+
+```
+$mvnw spring-boot:run
+```
+
+
+ 
+
