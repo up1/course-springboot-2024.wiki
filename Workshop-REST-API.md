@@ -26,10 +26,10 @@
 
 * Observability of service with Spring Boot
   * [Application metric](Application-metric)
-    * [Actuator](https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/production-ready.html)
-    * [Micrometer](https://micrometer.io/)
-    * [Prometheus](https://prometheus.io/)
-    * [Grafana](https://grafana.com/)
+    * Actuator
+    * Micrometer
+    * Prometheus
+    * Grafana
   * [Distributed tracing](Distributed-tracing)
     * [Spring Cloud Sleuth](https://spring.io/projects/spring-cloud-sleuth)
     * [OpenTelemetry](https://opentelemetry.io/)
