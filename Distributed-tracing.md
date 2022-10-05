@@ -7,7 +7,9 @@
 
 
 ### 1. Add dependency in file `pom.xml`
-
+* Spring Cloud Sleuth
+* Zipkin client
+* Jaeger client
 ```
 <dependency>
 	<groupId>org.springframework.cloud</groupId>
