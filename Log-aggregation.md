@@ -67,6 +67,17 @@ private static final Logger log = LoggerFactory.getLogger("outbound-logs");
 ```
 
 ### Logback with JSON format
+
+Add dependency in file `pom.xml`
+```
+<dependency>
+	<groupId>net.logstash.logback</groupId>
+	<artifactId>logstash-logback-encoder</artifactId>
+	<version>7.2</version>
+</dependency>
+```
+
+Edit file `logback-spring.xml`
 ```
 <appender name="jsonConsoleAppender" class="ch.qos.logback.core.ConsoleAppender">
         <encoder class="net.logstash.logback.encoder.LoggingEventCompositeJsonEncoder">
