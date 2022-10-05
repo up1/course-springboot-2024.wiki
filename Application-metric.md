@@ -106,3 +106,19 @@ Try to call API
 * http://localhost:8080/count/notfound
 * http://localhost:8080/count/error
 
+### 5. Download and Start Prometheus Server
+* [Download Prometheus](https://prometheus.io/download/)
+
+Config file `prometheus.yml`
+```
+scrape_configs:
+  - job_name: 'demo-service'
+    scrape_interval: 5s
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['localhost:8080']
+```
+
+Start prometheus server
+* Access to server with URL=http://localhost:9090
+
