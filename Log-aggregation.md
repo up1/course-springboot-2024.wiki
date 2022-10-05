@@ -79,43 +79,76 @@ Add dependency in file `pom.xml`
 
 Edit file `logback-spring.xml`
 ```
-<appender name="jsonConsoleAppender" class="ch.qos.logback.core.ConsoleAppender">
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{dd-MM-yyyy HH:mm:ss.SSS} %magenta([%thread]) %highlight(%-5level) %logger{36}.%M - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <appender name="SAVE-TO-FILE" class="ch.qos.logback.core.FileAppender">
+        <file>logs/application.log</file>
+        <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+            <Pattern>%d{dd-MM-yyyy HH:mm:ss.SSS} [%thread] %-5level %logger{36}.%M - %msg%n</Pattern>
+        </encoder>
+    </appender>
+
+    <appender name="OUTBOUND_LOGS" class="ch.qos.logback.core.FileAppender">
+        <file>logs/application-outbound.log</file>
+        <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+            <Pattern>%d{dd-MM-yyyy HH:mm:ss.SSS} [%thread] %-5level %logger{36}.%M - %msg%n</Pattern>
+        </encoder>
+    </appender>
+
+    <appender name="logstash" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/logstash.json</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_FILE}.json.%d{yyyy-MM-dd}.gz</fileNamePattern>
+            <maxHistory>7</maxHistory>
+        </rollingPolicy>
         <encoder class="net.logstash.logback.encoder.LoggingEventCompositeJsonEncoder">
             <providers>
                 <timestamp>
                     <timeZone>UTC</timeZone>
                 </timestamp>
-                <version/>
-                <logLevel/>
-                <message/>
-                <loggerName/>
-                <threadName/>
-                <context/>
                 <pattern>
-                    <omitEmptyFields>true</omitEmptyFields>
                     <pattern>
                         {
-                            "trace": {
-                            "trace_id": "%mdc{X-B3-TraceId}",
-                            "span_id": "%mdc{X-B3-SpanId}",
-                            "parent_span_id": "%mdc{X-B3-ParentSpanId}",
-                            "exportable": "%mdc{X-Span-Export}"
-                            }
+                        "timestamp": "@timestamp",
+                        "severity": "%level",
+                        "service": "${springAppName:-}",
+                        "trace": "%X{traceId:-}",
+                        "span": "%X{spanId:-}",
+                        "baggage": "%X{key:-}",
+                        "pid": "${PID:-}",
+                        "thread": "%thread",
+                        "class": "%logger{40}",
+                        "rest": "%message"
                         }
                     </pattern>
                 </pattern>
-                <mdc>
-                    <excludeMdcKeyName>traceId</excludeMdcKeyName>
-                    <excludeMdcKeyName>spanId</excludeMdcKeyName>
-                    <excludeMdcKeyName>parentId</excludeMdcKeyName>
-                    <excludeMdcKeyName>spanExportable</excludeMdcKeyName>
-                    <excludeMdcKeyName>X-B3-TraceId</excludeMdcKeyName>
-                    <excludeMdcKeyName>X-B3-SpanId</excludeMdcKeyName>
-                    <excludeMdcKeyName>X-B3-ParentSpanId</excludeMdcKeyName>
-                    <excludeMdcKeyName>X-Span-Export</excludeMdcKeyName>
-                </mdc>
-                <stackTrace/>
             </providers>
         </encoder>
     </appender>
+
+    <logger name="com.example.demolog" additivity="false" level="info">
+        <appender-ref ref="SAVE-TO-FILE" />
+        <appender-ref ref="STDOUT" />
+    </logger>
+
+    <logger name="outbound-logs" additivity="false" level="info">
+        <appender-ref ref="OUTBOUND_LOGS" />
+        <appender-ref ref="STDOUT" />
+    </logger>
+
+    <logger name="logstash" additivity="false" level="info">
+        <appender-ref ref="logstash" />
+    </logger>
+
+    <root level="INFO">
+        <appender-ref ref="STDOUT" />
+    </root>
+</configuration>
 ```
