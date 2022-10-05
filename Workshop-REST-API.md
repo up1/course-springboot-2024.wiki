@@ -20,8 +20,26 @@
     * [Gateway Testing](https://github.com/up1/course-springboot-2020/wiki/Gateway-Testing)
   * [Working with OpenFeign](https://github.com/up1/course-springboot-2022/wiki/Working-with-OpenFeign)
 
-* Logging with Logback
-  * [Logback and JSON format](Logback)
+* Observability of service with Spring Boot
+  * Application metric
+    * [Actuator](https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/production-ready.html)
+    * [Micrometer](https://micrometer.io/)
+    * [Prometheus](https://prometheus.io/)
+    * [Grafana](https://grafana.com/)
+  * Distributed tracing
+    * [Spring Cloud Sleuth](https://spring.io/projects/spring-cloud-sleuth)
+    * [OpenTelemetry](https://opentelemetry.io/)
+    * Tools
+      * [Zipkin](https://zipkin.io/)
+      * [Jaeger](https://www.jaegertracing.io/)
+    
+  * Log aggregation
+    * Logging with [Logback + JSON](Logback)
+    * [ELK Stack](https://www.elastic.co/)
+      * Elasticsearch
+      * Logstash + Beat
+      * Kibana
+  
   
 
 
