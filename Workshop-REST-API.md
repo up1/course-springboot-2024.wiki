@@ -24,6 +24,8 @@
   * Declarative
   * Programatic
 
+* [Contract testing with Spring Cloud Contract](https://github.com/up1/workshop-contract-test-spring)
+
 * Observability of service with Spring Boot
   * [Application metric](Application-metric)
     * Actuator
