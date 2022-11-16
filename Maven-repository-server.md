@@ -6,12 +6,12 @@
 * username and password
 * Create repository
  
-| No | Name | Type |   |   |
+| No | Name | Type |   |  Description |
 |----|----|------|---|---|
-|  1 |   maven-snapshots |   hosted   |   |   |
-|  2 |   maven-releases  |   hosted   |   |   |
-|  3 |   maven-central   |   proxy   |   |   |
-|  4 |   maven-public    |   group   |  maven-snapshots,maven-releases,maven-central |   |
+|  1 |   maven-snapshots |   hosted   |   |  Keep version x.x.x-snapshots |
+|  2 |   maven-releases  |   hosted   |   |  Keep version x.x.x |
+|  3 |   maven-central   |   proxy   |   |   Proxy to the remote repository|
+|  4 |   maven-public    |   group   |  maven-snapshots,maven-releases,maven-central |  |
 
 ## Step 2 :: `.m2/settings.xml` in local computer
 ```
