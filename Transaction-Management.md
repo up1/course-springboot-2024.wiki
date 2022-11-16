@@ -87,3 +87,16 @@ public void completeOrder(OrderRequest request) {
     sendInvoiceEmail() // Call external API
 }
 ```
+
+Config beans
+```
+@Bean
+public PlatformTransactionManager transactionManager(DataSource dataSource) {
+	return new DataSourceTransactionManager(dataSource);
+}
+
+@Bean
+public TransactionTemplate transactionTemplate(PlatformTransactionManager transactionManager) {
+	return new TransactionTemplate(transactionManager);
+}
+```
