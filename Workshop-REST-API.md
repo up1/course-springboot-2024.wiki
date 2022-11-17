@@ -1,5 +1,8 @@
 # Workshop REST API
 * [Slide](https://github.com/up1/course-springboot-2022/blob/main/slide/SCK-SPRING-BOOT-RESTFUL-API-WORKSHOP.pdf)
+* Apache Maven
+  * [Sub modules](Apache-Maven)
+  * [Custom Repository server](Maven-repository-server)
 * Controller layer
   * [Create REST Controller](https://github.com/up1/course-springboot-2020/wiki/Create-REST-API)
   * [How to test REST Controller ?](https://github.com/up1/course-springboot-2020/wiki/Controller-Testing)
