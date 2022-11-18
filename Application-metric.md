@@ -77,7 +77,7 @@ public class DemoMetricController {
     private MeterRegistry meterRegistry;
 
     @GetMapping("/count/{message}")
-    public ResponseEntity<String> count(String message) {
+    public ResponseEntity<String> count(@PathVariable String message) {
         if("success".equals(message)) {
             generateMetric("success");
             return new ResponseEntity<>("Success", HttpStatus.OK);
