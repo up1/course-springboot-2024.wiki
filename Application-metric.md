@@ -122,3 +122,15 @@ scrape_configs:
 Start prometheus server
 * Access to server with URL=http://localhost:9090
 
+
+## Reload prometheus
+
+Start server
+```
+$./prometheus --web.enable-lifecycle
+```
+
+Reload
+```
+$curl -i -XPOST localhost:9090/-/reload
+```
