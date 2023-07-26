@@ -10,5 +10,15 @@ Edit file `pom.xml`
 </dependency>
 ```
 
+
+For Spring Boot 3+
+```
+<dependency>
+	<groupId>org.springdoc</groupId>
+	<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+	<version>2.1.0</version>
+</dependency>
+```
+
 URL of Swagger UI
 * http://localhost:8080/swagger-ui.html
