@@ -1,4 +1,4 @@
-## Distributed tracing with Spring Boot
+## Distributed tracing with Spring Boot 2
 * [Spring Cloud Sleuth](https://spring.io/projects/spring-cloud-sleuth)
     * [OpenTelemetry](https://opentelemetry.io/)
     * Tools
@@ -56,6 +56,10 @@ $mvnw spring-boot:run
 Access url in each service
 * Service 1 = http://localhost:8081/service1/call
 * Service 2 = http://localhost:8082/service2/call
+
+
+## Distributed tracing with Spring Boot 3
+* TODO
 
 
  
