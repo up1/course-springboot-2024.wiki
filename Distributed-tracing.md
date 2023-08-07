@@ -83,6 +83,8 @@ logging.pattern.console: "%clr(%d{HH:mm:ss.SSS}){blue} %clr(%5p [${spring.applic
 
 ```
 
+* [Reference with Spring Boot 3](https://spring.io/blog/2022/10/12/observability-with-spring-boot-3)
+
 
  
 
