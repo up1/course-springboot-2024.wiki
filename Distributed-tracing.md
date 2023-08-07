@@ -59,7 +59,29 @@ Access url in each service
 
 
 ## Distributed tracing with Spring Boot 3
-* TODO
+
+
+application.yml
+```
+spring:
+  application:
+    name: demo
+  output.ansi.enabled: ALWAYS
+
+  zipkin:
+    base-url: http://localhost:9412
+
+management:
+  endpoints.web.exposure.include: '*'
+  metrics.distribution.percentiles-histogram.http.server.requests: true
+  tracing.sampling.probability: 1.0
+  zipkin:
+    tracing:
+      endpoint: http://xxx:9411/api/v2/spans
+
+logging.pattern.console: "%clr(%d{HH:mm:ss.SSS}){blue} %clr(%5p [${spring.application.name:}, trace_id=%X{traceId:-} span_id=%X{spanId:-}]){yellow} %clr(:){red} %clr(%m){faint}%n"
+
+```
 
 
  
