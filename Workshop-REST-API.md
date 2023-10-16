@@ -42,6 +42,7 @@
       * Zipkin
       * Jaeger
   * [Log aggregation](Log-aggregation)
+    * [AOP with Logging](https://github.com/up1/course-springboot-2022/wiki/AOP-with-Logging)
     * Logging with [Logback + JSON](Logback)
     * [ELK Stack](https://www.elastic.co/)
       * Elasticsearch
