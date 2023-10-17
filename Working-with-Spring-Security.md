@@ -65,7 +65,49 @@ pom.xml
 ```
 
 ## Step 2 :: Flow of authentication and authorization
-* Sign up
-* Sign in
-* Access to protected resources with JWT Token
+1. Sign up
+   * Create a new user (email and password)
+2. Sign in
+   * Use email and password
+   * Create JWT Token
+3. Access to protected resources with JWT Token
+
+## Step 3 :: Design, Develop and Test for Sign up API
+```
+POST http://127.0.0.1:8080/api/v1/auth/signup
+{
+    "email": "demo",
+    "password": "demo",
+    "firstName": "",
+    "lastName": ""
+}
+
+Response 200
+{
+  "token": "xxxx"
+}
+```
+
+## Step 4 :: Design, Develop and Test for Sign in API
+```
+POST http://127.0.0.1:8080/api/v1/auth/signin
+{
+    "email": "demo",
+    "password": "demo"
+}
+
+Response 200
+{
+  "token": "xxxx"
+}
+```
+
+## Step 5 :: Design, Develop and Test for Access to protected resources with JWT Token
+```
+GET http://127.0.0.1:8080/api/v1/customer
+HEADER
+* Authorization=Bearer <jwt token>
+
+Response 200
+```
 
