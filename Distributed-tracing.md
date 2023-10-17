@@ -60,6 +60,22 @@ Access url in each service
 
 ## Distributed tracing with Spring Boot 3
 
+### Add library
+```
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-aop</artifactId>
+</dependency>
+<dependency>
+	<groupId>io.micrometer</groupId>
+	<artifactId>micrometer-tracing-bridge-brave</artifactId>
+</dependency>
+<dependency>
+	<groupId>io.zipkin.reporter2</groupId>
+	<artifactId>zipkin-reporter-brave</artifactId>
+</dependency>
+```
+
 application.properties
 ```
 info.app.name=My demo service
