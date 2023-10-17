@@ -59,6 +59,8 @@ Access url in each service
 
 
 ## Distributed tracing with Spring Boot 3
+* Code Example
+  * https://github.com/up1/workshop-springboot-20231017/tree/main/demo_observability
 
 ### Step 1 ::  Add library
 ```
@@ -195,6 +197,7 @@ Call API with URL=http://localhost:8080/hi
 
 
 
+## Reference
 * [Reference with Spring Boot 3](https://spring.io/blog/2022/10/12/observability-with-spring-boot-3)
 
 
