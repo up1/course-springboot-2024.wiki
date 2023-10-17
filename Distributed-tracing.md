@@ -60,7 +60,7 @@ Access url in each service
 
 ## Distributed tracing with Spring Boot 3
 
-### Add library
+### Step 1 ::  Add library
 ```
 <dependency>
 	<groupId>org.springframework.boot</groupId>
@@ -75,6 +75,8 @@ Access url in each service
 	<artifactId>zipkin-reporter-brave</artifactId>
 </dependency>
 ```
+
+### Step 2 ::  Configuration
 
 application.properties
 ```
@@ -114,6 +116,84 @@ management:
 logging.pattern.console: "%clr(%d{HH:mm:ss.SSS}){blue} %clr(%5p [${spring.application.name:}, trace_id=%X{traceId:-} span_id=%X{spanId:-}]){yellow} %clr(:){red} %clr(%m){faint}%n"
 
 ```
+
+### Step 3 ::  Observed Aspect (AOP)
+
+ObserveConfiguration.java
+```
+import io.micrometer.observation.ObservationRegistry;
+import io.micrometer.observation.aop.ObservedAspect;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+@Configuration(proxyBeanMethods = false)
+public class ObserveConfiguration {
+    @Bean
+    ObservedAspect observedAspect(ObservationRegistry observationRegistry) {
+        return new ObservedAspect(observationRegistry);
+    }
+}
+```
+
+### Step 4 ::  Create Service
+
+DemoService.java
+```
+import io.micrometer.observation.annotation.Observed;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.stereotype.Service;
+
+import java.util.Random;
+
+@Service
+public class DemoService {
+    private static final Logger log = LoggerFactory.getLogger(DemoService.class);
+    private final Random random = new Random();
+
+    @Observed(name = "do.sth", contextualName = "try-do-something")
+    String doSth(String userId) {
+        log.info("Do something <{}>", userId);
+        try {
+            Thread.sleep(random.nextLong(200L)); // simulates latency
+        }
+        catch (InterruptedException e) {
+            throw new RuntimeException(e);
+        }
+        return "TODO Next";
+    }
+}
+```
+
+### Step 5 ::  Create Controller
+
+DemoTraceController.java
+```
+import io.micrometer.observation.annotation.Observed;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class DemoTraceController {
+
+    private final DemoService demoService;
+
+    public DemoTraceController(DemoService demoService) {
+        this.demoService = demoService;
+    }
+
+    @GetMapping("hi")
+    @Observed(name = "do.sth", contextualName = "say-hi")
+    public String sayHi() {
+        return demoService.doSth("123");
+    }
+
+}
+```
+
+Call API with URL=http://localhost:8080/hi
+
+
 
 * [Reference with Spring Boot 3](https://spring.io/blog/2022/10/12/observability-with-spring-boot-3)
 
