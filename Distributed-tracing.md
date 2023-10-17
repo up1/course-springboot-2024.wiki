@@ -60,6 +60,19 @@ Access url in each service
 
 ## Distributed tracing with Spring Boot 3
 
+application.properties
+```
+info.app.name=My demo service
+info.app.description=My demo service description
+info.app.version=1.0.0
+
+management.info.env.enabled=true
+management.endpoints.web.exposure.include=health,info,prometheus
+
+management.metrics.distribution.percentiles-histogram.http.server.requests=true
+management.tracing.sampling.probability=1.0
+management.zipkin.tracing.endpoint=http://xxx:9411/api/v2/spans
+```
 
 application.yml
 ```
@@ -67,9 +80,6 @@ spring:
   application:
     name: demo
   output.ansi.enabled: ALWAYS
-
-  zipkin:
-    base-url: http://localhost:9412
 
 management:
   endpoints.web.exposure.include: '*'
