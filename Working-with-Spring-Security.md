@@ -4,6 +4,9 @@
     * [JWT-JSON Web Tokens](https://jwt.io/)
     * Session storage with Database or Memmory
 
+## Code demo
+* https://github.com/up1/workshop-springboot-20231017/tree/main/demo_secure
+
 ## Step 1 :: Add Spring Security library
 
 build.gradle
