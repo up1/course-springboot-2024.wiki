@@ -44,3 +44,14 @@ public interface UserRepository extends JpaRepository<User, Integer> {
 
 }
 ```
+
+## Initial data
+* schema.sql
+* data.sql
+
+application.properties
+```
+spring.jpa.defer-datasource-initialization=true
+spring.sql.init.mode=always
+spring.jpa.hibernate.ddl-auto=none
+```
