@@ -76,6 +76,8 @@ management.endpoints.web.exposure.include=health,info,prometheus
 management.metrics.distribution.percentiles-histogram.http.server.requests=true
 management.tracing.sampling.probability=1.0
 management.zipkin.tracing.endpoint=http://xxx:9411/api/v2/spans
+
+logging.pattern.level=%5p [${spring.application.name:},%X{traceId:-},%X{spanId:-}]
 ```
 
 application.yml
