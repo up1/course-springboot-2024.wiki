@@ -22,12 +22,12 @@
     * [Working with Gateway](https://github.com/up1/course-springboot-2020/wiki/Gateway-example)
     * [Gateway Testing](https://github.com/up1/course-springboot-2020/wiki/Gateway-Testing)
   * [Working with OpenFeign](https://github.com/up1/course-springboot-2022/wiki/Working-with-OpenFeign)
-
 * [Transaction Management](https://github.com/up1/course-springboot-2022/wiki/Transaction-Management)
   * Declarative
   * Programatic
-
 * [Contract testing with Spring Cloud Contract](https://github.com/up1/workshop-contract-test-spring)
+* Secure service
+  * [Working with Spring Security](https://github.com/up1/course-springboot-2020/wiki/Working-with-Spring-Security)
 
 * Observability of service with Spring Boot
   * [Application metric](Application-metric)
