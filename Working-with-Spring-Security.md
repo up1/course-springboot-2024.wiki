@@ -2,7 +2,7 @@
   * [Spring Security](https://spring.io/projects/spring-security)
     * Use username and password for authentication process
     * [JWT-JSON Web Tokens](https://jwt.io/)
-    * Session storage with Redis or Memmory-based
+    * Session storage with Database or Memmory
 
 ## Step 1 :: Add Spring Security library
 
@@ -88,6 +88,12 @@ Response 200
 }
 ```
 
+### Design class with Spring Boot
+* AuthenticationController
+  * SignUpResponse signup(SignUpRequest)
+* AuthenticationService
+  * signup()
+
 ## Step 4 :: Design, Develop and Test for Sign in API
 ```
 POST http://127.0.0.1:8080/api/v1/auth/signin
@@ -101,6 +107,12 @@ Response 200
   "token": "xxxx"
 }
 ```
+
+### Design class with Spring Boot
+* AuthenticationController
+  * SigninResponse signin(SigninRequest)
+* AuthenticationService
+  * signin()
 
 ## Step 5 :: Design, Develop and Test for Access to protected resources with JWT Token
 ```
