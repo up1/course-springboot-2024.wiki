@@ -1,5 +1,43 @@
 # Gateway Testing with Contract Stub Runner
 
+## Add dependency in `pom.xml`
+* Contract Stub Runner
+
+```
+<properties>
+    <java.version>11</java.version>
+    <spring-cloud.version>2020.0.0</spring-cloud.version>
+</properties>
+
+<dependencies>
+    <dependency>
+        <groupId>org.springframework.cloud</groupId>
+        <artifactId>spring-cloud-starter-contract-stub-runner</artifactId>
+        <scope>test</scope>
+    </dependency>
+</dependencies>
+
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.cloud</groupId>
+            <artifactId>spring-cloud-dependencies</artifactId>
+            <version>${spring-cloud.version}</version>
+            <type>pom</type>
+            <scope>import</scope>
+        </dependency>
+    </dependencies>
+</dependencyManagement>
+
+<repositories>
+    <repository>
+        <id>spring-milestones</id>
+        <name>Spring Milestones</name>
+        <url>https://repo.spring.io/milestone</url>
+    </repository>
+</repositories>
+```
+
 **Edit file `resources/application.properties` in test**
 ```
 post.api.url=http://localhost:9999
