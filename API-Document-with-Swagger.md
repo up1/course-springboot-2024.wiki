@@ -2,6 +2,8 @@
 
 
 Edit file `pom.xml`
+
+For Spring Boot 2
 ```
 <dependency>
       <groupId>org.springdoc</groupId>
