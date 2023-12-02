@@ -3,6 +3,10 @@
 * [Miro board](https://miro.com/app/board/uXjVPRVhZ2c=/?share_link_id=518620886398)
 
 
+## Past workshops
+* [workshop-springboot-20231017](https://github.com/up1/workshop-springboot-20231017)
+* [Spring security workshop](https://github.com/up1/demo-spring-security)
+
 
 ### Code coverage with Jacoco + Gradle
 
