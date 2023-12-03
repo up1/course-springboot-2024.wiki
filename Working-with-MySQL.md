@@ -57,3 +57,14 @@ Run testing and see result
 ```
 $mvnw clean test
 ```
+
+### Start MySQL with Docker
+```
+docker container run -d --name mysql \
+    -e MYSQL_ROOT_PASSWORD=my-secret-pw \
+    -e MYSQL_USER=user \
+    -e MYSQL_PASSWORD=password \
+    -e MYSQL_DATABASE=demo_workshop \
+    -p 3306:3306 \
+    mysql:8.2.0
+```
