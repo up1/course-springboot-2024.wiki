@@ -16,6 +16,7 @@
   * [How to test Repository ?](https://github.com/up1/course-springboot-2020/wiki/Repository-Testing)
   * [REST Controller + Repository](https://github.com/up1/course-springboot-2020/wiki/Controller-use-Repository)
   * Service + Repository
+  * [Working with MySQL](https://github.com/up1/course-springboot-2020/wiki/Working-with-MySQL)
   * [Working with PostgreSQL](https://github.com/up1/course-springboot-2020/wiki/Working-with-PostgreSQL)
 * Gateway layer
   * Working with RestTemplate
