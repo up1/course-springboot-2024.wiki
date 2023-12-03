@@ -24,13 +24,10 @@
 
 * File `src/main/resources/application.properties`
 ```
-spring.datasource.url=${MYSQL_URL:jdbc:mysql://localhost:3306/demo_workshop?verifyServerCertificate=false&useSSL=false&requireSSL=false}
+spring.datasource.url=${MYSQL_URL:jdbc:mysql://174.138.26.57:3306/demo_workshop?allowPublicKeyRetrieval=true&useSSL=false}
 spring.datasource.username=${MYSQL_USER:user}
 spring.datasource.password=${MYSQL_PASS:password}
-
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
-
-# Hibernate ddl auto (create, create-drop, validate, update)
 spring.jpa.hibernate.ddl-auto = none
 spring.jpa.show-sql=true
 ```
