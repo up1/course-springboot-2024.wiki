@@ -1,4 +1,4 @@
-## Distributed tracing with Spring Boot 2
+# Distributed tracing with Spring Boot 2
 * [Spring Cloud Sleuth](https://spring.io/projects/spring-cloud-sleuth)
     * [OpenTelemetry](https://opentelemetry.io/)
     * Tools
@@ -58,8 +58,9 @@ Access url in each service
 * Service 2 = http://localhost:8082/service2/call
 
 
-## Distributed tracing with Spring Boot 3
+# Distributed tracing with Spring Boot 3
 * Code Example
+  * https://github.com/up1/demo-spring-observability
   * https://github.com/up1/workshop-springboot-20231017/tree/main/demo_observability
 
 ### Step 1 ::  Add library
