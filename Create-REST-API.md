@@ -33,6 +33,13 @@ public class UserController {
         return userResponseList;
     }
 
+    // Custom status code
+    @GetMapping("/hello")
+    @ResponseStatus(HttpStatus.OK)
+    public String sayHi() {
+        return "Hello Spring Boot";
+    }
+
 }
 ```
 
