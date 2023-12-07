@@ -3,8 +3,9 @@
 * Apache Maven
   * [Sub modules](Apache-Maven)
   * [Custom Repository server](Maven-repository-server)
-* Code Coverage
+* Code Quality
   * [Example with maven and gradle](https://github.com/up1/course-springboot-2022/wiki/Code-Coverage-with-Jacoco)
+  * [Static Code Analysis with SonarQube](https://github.com/up1/course-springboot-2022/wiki/Static-code-Analysis-with-SoanrQube)
 * Controller layer
   * [Create REST Controller](https://github.com/up1/course-springboot-2020/wiki/Create-REST-API)
   * [How to test REST Controller ?](https://github.com/up1/course-springboot-2020/wiki/Controller-Testing)
