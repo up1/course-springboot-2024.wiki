@@ -23,20 +23,17 @@ sonar.projectVersion=1.0
 
 sonar.sources=src
 sonar.java.source=src/main/java
-sonar.java.binaries=build/classes
+sonar.java.binaries=target/classes
 sonar.language=java
 sonar.sourceEncoding=UTF-8
 
-sonar.junit.reportPaths=build/test-results
+sonar.junit.reportPaths=target/surefire-reports
 ```
 
 ## Start scan with Apache Maven
 ```
 ./mvnw sonar:sonar \
  -Dsonar.host.url=http://128.199.83.90:9000 \
- -Dsonar.projectKey=demo01 \
- -Dsonar.projectName=demo01 \
  -Dsonar.login=admin \
- -Dsonar.password=password \
- -Dsonar.java.binaries=target/classes
+ -Dsonar.password=password
 ```
