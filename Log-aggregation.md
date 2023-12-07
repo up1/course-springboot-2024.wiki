@@ -67,6 +67,7 @@ private static final Logger log = LoggerFactory.getLogger("outbound-logs");
 ```
 
 ### Logback with JSON format
+* [Logback JSON encoder and appenders](https://github.com/logfellow/logstash-logback-encoder)
 
 Add dependency in file `pom.xml`
 ```
