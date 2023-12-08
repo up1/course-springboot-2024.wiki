@@ -32,7 +32,7 @@ sonar.junit.reportPaths=target/surefire-reports
 
 ## Start scan with Apache Maven
 ```
-./mvnw sonar:sonar \
+mvnw sonar:sonar \
  -Dsonar.host.url=http://128.199.83.90:9000 \
  -Dsonar.login=admin \
  -Dsonar.password=password
