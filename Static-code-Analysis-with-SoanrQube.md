@@ -35,5 +35,8 @@ sonar.junit.reportPaths=target/surefire-reports
 mvnw sonar:sonar \
  -Dsonar.host.url=http://128.199.83.90:9000 \
  -Dsonar.login=admin \
- -Dsonar.password=password
+ -Dsonar.password=password \
+ -Dsonar.projectKey=somkiat \
+ -Dsonar.projectName=somkiat \
+ -Dsonar.java.binaries=target/classes
 ```
