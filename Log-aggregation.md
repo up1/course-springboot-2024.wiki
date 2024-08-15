@@ -7,6 +7,16 @@
 
 ## Working with Logback library
 
+Add dependencies :: [Logback JSON encoder and appenders](https://github.com/logfellow/logstash-logback-encoder)
+```
+<dependency>
+	<groupId>net.logstash.logback</groupId>
+	<artifactId>logstash-logback-encoder</artifactId>
+	<version>8.0</version>
+</dependency>
+```
+
+
 Basic with JSON `logback-spring.xml`
 ```
 <configuration>
