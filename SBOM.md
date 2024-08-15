@@ -1,4 +1,5 @@
 ## Spring Boot SBOM (Software Bill of Materials)
+* https://spring.io/blog/2024/05/24/sbom-support-in-spring-boot-3-3
 
 ## Add dependencies to project
 * Spring Boot Actuator 
