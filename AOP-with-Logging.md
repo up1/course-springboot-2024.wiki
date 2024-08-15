@@ -74,7 +74,47 @@ public class LoggingAspect {
 
 ```
 
-## Step 3 :: Coding and Run
+## Step 3 :: Execution time of controller
+
+3.1 LogExecutionTime.java
+```
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+
+@Retention(RetentionPolicy.RUNTIME)
+@Target(ElementType.METHOD)
+public @interface LogExecutionTime {
+}
+```
+
+3.2 LoggingAspect.java
+```
+import org.aspectj.lang.ProceedingJoinPoint;
+import org.aspectj.lang.annotation.Around;
+import org.aspectj.lang.annotation.Aspect;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.stereotype.Component;
+
+@Aspect
+@Component
+public class LoggingAspect {
+    private final Logger logger = LoggerFactory.getLogger(LoggingAspect.class);
+
+    @Around("@annotation(LogExecutionTime)")
+    public Object logExecutionTime(ProceedingJoinPoint joinPoint) throws Throwable {
+        long startTime = System.currentTimeMillis();
+        Object proceed = joinPoint.proceed();
+        long endTime = System.currentTimeMillis();
+        logger.info(joinPoint.getSignature() + " executed in " + (endTime - startTime) + "ms");
+        return proceed;
+    }
+}
+```
+
+## Step 4 :: Coding and Run
 
 
 ### Reference websites
