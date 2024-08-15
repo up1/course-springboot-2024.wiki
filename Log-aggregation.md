@@ -7,7 +7,34 @@
 
 ## Working with Logback library
 
-File `logback-spring.xml`
+Basic with JSON `logback-spring.xml`
+```
+<configuration>
+
+    <appender name="jsonEncoder" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder class="ch.qos.logback.classic.encoder.JsonEncoder"/>
+    </appender>
+
+    <root level="info">
+        <appender-ref ref="jsonEncoder"/>
+    </root>
+
+</configuration>
+```
+
+Write log
+```
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+private final Logger logger = LoggerFactory.getLogger(EmployeeController.class);
+
+logger.info("Handling getById request");
+```
+
+
+
+Advance File `logback-spring.xml`
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
