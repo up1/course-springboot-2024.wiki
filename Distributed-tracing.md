@@ -62,6 +62,7 @@ Access url in each service
 * Code Example
   * https://github.com/up1/demo-spring-observability
   * https://github.com/up1/workshop-springboot-20231017/tree/main/demo_observability
+  * https://github.com/xsreality/spring-boot-tracing-demo
 
 ### Step 1 ::  Add library
 ```
