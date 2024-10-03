@@ -25,6 +25,12 @@
 	<version>1.20.2</version>
 	<scope>test</scope>
 </dependency>
+<dependency>
+	<groupId>com.mysql</groupId>
+	<artifactId>mysql-connector-j</artifactId>
+	<version>8.3.0</version>
+	<scope>runtime</scope>
+</dependency>
 ```
 
 ## Config application.properties
