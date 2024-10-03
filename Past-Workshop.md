@@ -1,4 +1,7 @@
 ### List of workshops
+* [Workshop TTB 2024/10/02-05](https://github.com/up1/demo-workshop-20241002)
+  * Spring Boot 3.3.4
+  * MySQL
 * [Workshop KTB 2023/09/05-06](https://github.com/up1/workshop-tdd-java-springboot-20230904)
 * [Workshop SCB 2023/07/26-27](https://github.com/up1/demo-springboot-202307)
 * [Workshop IMC 2022/11/16-18](https://github.com/up1/spring-workshop-20221116)
