@@ -1,6 +1,16 @@
-## Working with [Logback](https://logback.qos.ch/)
+# Working with [Logback](https://logback.qos.ch/)
+* [JSONEncoder](https://github.com/logfellow/logstash-logback-encoder)
 
-Add file `src/main/resources/logback-spring.xml`
+## Pom.xml
+```
+<dependency>
+    <groupId>net.logstash.logback</groupId>
+    <artifactId>logstash-logback-encoder</artifactId>
+    <version>8.0</version>
+</dependency>
+```
+
+## Add file `src/main/resources/logback-spring.xml`
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
