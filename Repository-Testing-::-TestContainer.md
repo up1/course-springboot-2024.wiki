@@ -124,3 +124,27 @@ class UserRepositoryMySQLTest {
 }
 ```
 
+## 5. Working with Docker compose
+pom.xml
+```
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-docker-compose</artifactId>
+	<optional>true</optional>
+</dependency>
+```
+
+Create file `docker-compose.yml`
+```
+services:
+  mysql:
+    image: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: secret
+      MYSQL_DATABASE: test
+      MYSQL_USER: user
+      MYSQL_PASSWORD: password
+    ports:
+      - "3306:3306"
+```
+
