@@ -34,6 +34,7 @@
   * [Working with Spring Security](https://github.com/up1/course-springboot-2020/wiki/Working-with-Spring-Security)
 
 * Observability of service with Spring Boot
+  * [Code Example with Spring Boot 3.3.4](https://github.com/up1/workshop-springboot3-opentelemetry)
   * [Code Example](https://github.com/up1/demo-spring-observability)
   * [Application metric](Application-metric)
     * Actuator
