@@ -1,6 +1,5 @@
 # List of workshops and code examples
 * [REST API workshop](https://github.com/up1/course-springboot-2022/wiki/Workshop-REST-API)
-* [Miro board](https://miro.com/app/board/uXjVPRVhZ2c=/?share_link_id=518620886398)
 
 
 ## Past workshops
