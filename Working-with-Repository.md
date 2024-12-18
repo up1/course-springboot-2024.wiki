@@ -1,4 +1,5 @@
 # Working with Repository + H2 database
+* [Multiple databases in project](https://github.com/up1/workshop-springboot-20241217/tree/main/multidb)
 
 ## Using [Spring Data JPA](https://spring.io/projects/spring-data-jpa)
 
