@@ -177,3 +177,69 @@ public class UserNotFoundException extends RuntimeException {
 }
 ```
 
+## 6. Validate request
+* Add spring-boot-starter-validation
+
+### CreateUserRequest.java
+```
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Pattern;
+
+public class CreateUserRequest {
+
+    @NotBlank(message = "Username is required")
+    private String username;
+
+    @NotBlank(message = "Password is required")
+    @Pattern(regexp = "^(?=.*\\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=!*()]).{8,}$", message = "Password must be 8 characters long and combination of uppercase letters, lowercase letters, numbers, special characters.")
+    private String password;
+...
+``` 
+
+### UserController.java
+```
+RestController
+public class UserController {
+
+    @PostMapping("/public/user")
+    public UserResponse register(@Valid @RequestBody CreateUserRequest request) {
+        // Validate requests
+
+        // Return response
+        return new UserResponse();
+
+    }
+
+}
+
+### Add RestControllerAdvice to handle exception
+* MethodArgumentNotValidException
+* HttpMessageNotReadableException
+
+```
+@RestControllerAdvice
+public class ValidationExceptionHandler {
+
+    @ExceptionHandler(exception = {MethodArgumentNotValidException.class})
+    public ResponseEntity<?> notValid(MethodArgumentNotValidException ex, HttpServletRequest request) {
+        List<String> errors = new ArrayList<>();
+
+        ex.getAllErrors().forEach(err -> errors.add(err.getDefaultMessage()));
+
+        Map<String, List<String>> result = new HashMap<>();
+        result.put("errors", errors);
+
+        return new ResponseEntity<>(result, HttpStatus.BAD_REQUEST);
+    }
+
+    @ExceptionHandler(exception = {HttpMessageNotReadableException.class})
+    public ResponseEntity<?> badRequest(HttpMessageNotReadableException ex) {
+        Map<String, String> result = new HashMap<>();
+        result.put("error", ex.getMessage());
+        return new ResponseEntity<>(result, HttpStatus.BAD_REQUEST);
+    }
+
+}
+```
+```
+
