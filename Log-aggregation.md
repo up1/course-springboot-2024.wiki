@@ -5,6 +5,26 @@
   * Logstash + Beat
   * Kibana
 
+## Working with Spring 3.4.4
+* [Structured log](https://spring.io/blog/2024/08/23/structured-logging-in-spring-boot-3-4)
+* [Structured Logging in Spring Boot](https://www.baeldung.com/spring-boot-structured-logging)
+
+File application.properties
+```
+logging.structured.format.console=logstash
+```
+
+Write log
+```
+private static final Logger LOGGER = LoggerFactory.getLogger(FirstFilter.class);
+
+
+LOGGER.atInfo()
+  .addKeyValue("URI", request.getRequestURI())
+ .log("First filter with " +  request.getRequestURI());
+```
+
+
 ## Working with Logback library
 
 Add dependencies :: [Logback JSON encoder and appenders](https://github.com/logfellow/logstash-logback-encoder)
