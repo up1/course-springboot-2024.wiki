@@ -29,7 +29,15 @@ spring.datasource.username=${MYSQL_USER:user}
 spring.datasource.password=${MYSQL_PASS:password}
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 spring.jpa.hibernate.ddl-auto = none
+
 spring.jpa.show-sql=true
+
+
+# Sets the maximum number of connections to 20
+spring.datasource.hikari.maximum-pool-size=20
+# Sets the minimum number of idle connections to 20
+spring.datasource.hikari.minimum-idle=20 
+
 ```
 
 Start server for testing configuration
