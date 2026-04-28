@@ -20,7 +20,42 @@
 </dependency>
 ```
 
-## Step 2 :: Create Aspect and Pointcut to write log
+## Step 2 :: Create Aspect and Pointcut
+```
+import org.aspectj.lang.JoinPoint;
+import org.aspectj.lang.annotation.After;
+import org.aspectj.lang.annotation.Aspect;
+import org.aspectj.lang.annotation.Before;
+import org.aspectj.lang.annotation.Pointcut;
+import org.springframework.stereotype.Component;
+
+@Aspect
+@Component
+public class LoggingAspect {
+
+    @Pointcut("execution(* com.example.demotx..*(..)))")
+    public void logPointcut(){
+    }
+
+    @Before("logPointcut()")
+    public void logAllMethodCallsAdvice(JoinPoint joinPoint){
+        System.out.println("In Before Aspect at " + joinPoint.getSignature().getName());
+        // show method arguments
+        Object[] args = joinPoint.getArgs();
+        for (Object arg : args) {
+            System.out.println("Argument: " + arg);
+        }
+    }
+
+    @After("logPointcut()")
+    public void logMethodCallsAfterAdvice(JoinPoint joinPoint) {
+        System.out.println("In After Aspect at " + joinPoint.getSignature().getName());
+    }
+
+}
+```
+
+## Step 3 :: Create Aspect and Pointcut to write log
 ```
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -74,7 +109,7 @@ public class LoggingAspect {
 
 ```
 
-## Step 3 :: Execution time of controller
+## Step 4 :: Execution time of controller
 
 3.1 LogExecutionTime.java
 ```
@@ -114,7 +149,7 @@ public class LoggingAspect {
 }
 ```
 
-## Step 4 :: Coding and Run
+## Step 5 :: Coding and Run
 
 
 ### Reference websites
