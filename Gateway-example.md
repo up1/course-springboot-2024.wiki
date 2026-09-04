@@ -63,3 +63,30 @@ public RestTemplate restTemplate() {
     return new RestTemplateBuilder().build();
 }
 ```
+
+
+## Working with RestClient
+```
+@Component
+public class PostGateway {
+
+    private final RestClient restClient;
+
+    public PostGateway(RestClient.Builder restClientBuilder,
+                       @Value("${post.api.url}") final String baseUrl) {
+        HttpClient httpClient = HttpClient.newBuilder().version(HttpClient.Version.HTTP_1_1).build();
+        this.restClient = restClientBuilder.baseUrl(baseUrl)
+                .requestFactory(new JdkClientHttpRequestFactory(httpClient))
+                .build();
+    }
+
+    public Optional<PostResponse> getPostById(int id) {
+        PostResponse response = restClient.get()
+                .uri("/posts/" + id)
+                .retrieve()
+                .body(PostResponse.class);
+        return Optional.ofNullable(response);
+    }
+
+}
+```
