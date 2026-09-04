@@ -65,7 +65,7 @@ public RestTemplate restTemplate() {
 ```
 
 
-## Working with RestClient
+## Working with [RestClient](https://docs.spring.io/spring-framework/reference/integration/rest-clients.html)
 ```
 @Component
 public class PostGateway {
