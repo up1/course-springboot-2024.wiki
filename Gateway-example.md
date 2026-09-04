@@ -90,3 +90,21 @@ public class PostGateway {
 
 }
 ```
+
+Testing
+```
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
+class PostGatewayTest {
+
+    @Autowired
+    private PostGateway postGateway;
+
+    @Test
+    void getPostById() {
+        Optional<PostResponse> result = postGateway.getPostById(1);
+        assertTrue(result.isPresent());
+        PostResponse post = result.get();
+        assertNotNull(post);
+    }
+}
+```
